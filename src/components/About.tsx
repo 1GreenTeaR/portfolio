@@ -36,27 +36,26 @@ const About: React.FC = () => {
             <div className="about-card">
               <h3>Who Am I?</h3>
               <p>
-                I'm a self-taught junior developer who loves learning and
-                building things people can use. I'm now looking for my first job
-                in tech!
+                I'm a self-taught developer who enjoys building things people
+                can actually use. I work with modern web technologies and keep
+                sharpening my craft.
               </p>
             </div>
 
             <div className="about-card">
               <h3>What I've Built</h3>
               <p>
-                From JavaScript games to my first React apps, every project here
-                marks a step in my growth. I enjoy trying new tech and solving
-                new problems.
+                From JavaScript games to React apps, the projects here show how
+                I approach design, logic, and polish. I like picking up new
+                tools and solving problems that need a bit of both.
               </p>
             </div>
 
             <div className="about-card">
               <h3>What's Next?</h3>
               <p>
-                I'm preparing to join a team where I can learn more and
-                contribute. If you need a motivated junior developer, let's
-                connect!
+                I'm looking to join a team where I can ship useful work and keep
+                growing as a developer. If you're hiring, let's connect.
               </p>
             </div>
           </div>
@@ -68,7 +67,7 @@ const About: React.FC = () => {
             </div>
             <div className="stat-item">
               <div className="stat-number">2+</div>
-              <div className="stat-label">Years Learning</div>
+              <div className="stat-label">Years Building</div>
             </div>
             <div className="stat-item">
               <div className="stat-number">100%</div>

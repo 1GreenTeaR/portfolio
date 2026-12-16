@@ -82,6 +82,7 @@
 .project-card:hover .project-overlay {
   transform: translateY(0);
 }
+
 /* Show overlay on devices with touch and no mouse */
 @media (pointer: coarse) and (hover: none) {
   .project-overlay {
@@ -143,7 +144,8 @@
   gap: var(--space-xs)
 }
 
-.source-btn, .preview-btn {
+.source-btn,
+.preview-btn {
   --color: var(--accent-primary);
 
   /* --color: rgb(24, 218, 121); */
@@ -167,12 +169,14 @@
   color: var(--color);
 }
 
-.source-btn svg, .preview-btn svg {
+.source-btn svg,
+.preview-btn svg {
   width: 24px;
   height: 24px;
 }
 
-.source-btn, .preview-btn :hover {
+.source-btn,
+.preview-btn :hover {
   cursor: pointer;
 }
 

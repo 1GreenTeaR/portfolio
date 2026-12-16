@@ -21,7 +21,7 @@ const Contact: React.FC = () => {
       <div className="container">
         <div className="section-header">
           <h2 className="section-title">Get In Touch</h2>
-          <p className="section-subtitle">Please hire me 🙏</p>
+          <p className="section-subtitle">Open to opportunities</p>
         </div>
 
         <div className="contact-content">
